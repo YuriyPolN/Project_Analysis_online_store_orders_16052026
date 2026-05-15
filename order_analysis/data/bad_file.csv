@@ -1,0 +1,11 @@
+order_id,person_id,order_date,status,total_amount,currency,payment_method,shipping_method,notes
+1,100,2024-01-01,Delivered,100.5,USD,credit_card,standard,
+2,200,2024-01-02,Delivered,NOT_A_NUMBER,USD,paypal,express,
+3,300,2024-01-03,Delivered,300.75,EUR,klarna,fedex,
+4,400,2024-01-04,Delivered,INVALID,GBP,credit_card,ups,
+5,500,2024-01-05,Delivered,500.25,USD,paypal,dhl,
+6,600,2024-01-06,Delivered,WRONG,EUR,klarna,standard,
+7,700,2024-01-07,Delivered,700.0,USD,credit_card,express,
+8,800,2024-01-08,Delivered,TEXT_HERE,GBP,paypal,fedex,
+9,900,2024-01-09,Delivered,900.0,USD,klarna,ups,
+10,1000,2024-01-10,Delivered,BAD_VALUE,EUR,credit_card,dhl,
